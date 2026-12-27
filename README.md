@@ -34,3 +34,9 @@ Skin reactions alone do not identify bed bugs. Record visual evidence around the
 [English bed bug inspection and follow-up](https://maribsanitation.wordpress.com/en/bed-bug-inspection/)
 
 [المكتبة الأم للمكافحة](https://github.com/marabelmadennhsanitation/pest-control-services) · هذه إرشادات توعوية، ليست تشخيصاً أو ضماناً للتغطية الفورية؛ تُراجع منطقة العقار وملاءمة العمل والموافقات قبل التنفيذ. لا تُنشر بيانات العملاء في Issues.
+
+
+## مواد توعوية مرتبطة | Related educational posts
+
+- [Reddit — خمس خطوات لتقليل انتقال بق الفراش بعد السفر](https://www.reddit.com/r/u_maribsanitation1/comments/1yuhph9/)
+- [Tumblr — الوقاية من بق الفراش بعد السفر](https://www.tumblr.com/marabelmadennh/837149449493102592)
