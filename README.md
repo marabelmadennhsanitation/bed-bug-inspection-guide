@@ -40,3 +40,14 @@ Skin reactions alone do not identify bed bugs. Record visual evidence around the
 
 - [Reddit — خمس خطوات لتقليل انتقال بق الفراش بعد السفر](https://www.reddit.com/r/u_maribsanitation1/comments/1yuhph9/)
 - [Tumblr — الوقاية من بق الفراش بعد السفر](https://www.tumblr.com/marabelmadennh/837149449493102592)
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Reddit — مكافحة بق الفراش في الإمارات السبع: علامات الاشتباه والوقاية من الانتقال](https://www.reddit.com/user/maribsanitation1/comments/1yudr9p/)
+- [TikTok — فحص بق الفراش في الشارقة](https://www.tiktok.com/@marab_elmadennh_ph/video/7724956856866688257)
+- [TikTok — فحص بق الفراش في دبي بعد السفر](https://www.tiktok.com/@marab_elmadennh_ph/video/7724957266776001812)
+- [TikTok — فحص بق الفراش في رأس الخيمة](https://www.tiktok.com/@marab_elmadennh_ph/video/7724957776417492245)
+- [TikTok — بق الفراش في الشارقة ودبي ورأس الخيمة](https://www.tiktok.com/@marab_elmadennh_ph/video/7722865025093881140)
